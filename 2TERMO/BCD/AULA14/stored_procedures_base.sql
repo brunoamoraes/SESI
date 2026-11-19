@@ -1,3 +1,4 @@
+-- Active: 1794917647857@@127.0.0.1@3306@smartcoffee_procedures_bruno
 DROP DATABASE IF EXISTS smartcoffee_procedures_bruno;
 CREATE DATABASE smartcoffee_procedures_bruno;
 USE smartcoffee_procedures_bruno;
