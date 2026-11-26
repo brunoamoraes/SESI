@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cronograma de Apresentações - Banco de Dados 360° · SESI</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent: #38bdf8;
+            --border: #334155;
+            --badge-bg: #0284c7;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 2rem;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 950px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 2.5rem;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 1.5rem;
+        }
+
+        header h1 {
+            margin: 0;
+            color: var(--accent);
+            font-size: 2rem;
+            letter-spacing: 0.5px;
+        }
+
+        header p {
+            color: var(--text-muted);
+            margin: 0.5rem 0 0;
+        }
+
+        .rules-box {
+            background-color: rgba(56, 189, 248, 0.1);
+            border-left: 4px solid var(--accent);
+            padding: 1rem 1.5rem;
+            border-radius: 0 8px 8px 0;
+            margin-bottom: 2rem;
+            font-size: 0.95rem;
+        }
+
+        .day-section {
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+            border: 1px solid var(--border);
+        }
+
+        .day-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .day-header h2 {
+            margin: 0;
+            font-size: 1.35rem;
+            color: #fff;
+        }
+
+        .badge {
+            background-color: var(--badge-bg);
+            color: #fff;
+            padding: 0.3rem 0.85rem;
+            border-radius: 9999px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+        }
+
+        th, td {
+            padding: 0.9rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        th {
+            color: var(--text-muted);
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        tr:hover {
+            background-color: rgba(255, 255, 255, 0.03);
+        }
+
+        .time-col {
+            font-weight: bold;
+            color: var(--accent);
+            white-space: nowrap;
+            width: 15%;
+        }
+
+        .group-col {
+            font-weight: 600;
+            white-space: nowrap;
+            width: 15%;
+        }
+
+        .scenario-col {
+            width: 35%;
+        }
+
+        .members-col {
+            color: var(--text-muted);
+            font-style: italic;
+            width: 35%;
+        }
+
+        @media (max-width: 768px) {
+            body { padding: 1rem; }
+            th, td { padding: 0.6rem; font-size: 0.9rem; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Operação Banco de Dados 360° · SESI</h1>
+        <p>Apresentação</p>
+    </header>
+
+    <div class="rules-box">
+        <strong>Diretrizes para Apresentação:</strong> Cada equipe terá o tempo máximo de <strong>15 minutos</strong> para apresentação (incluindo demonstração ao vivo do banco e perguntas). Todos os integrantes devem participar.
+    </div>
+
+    <!-- DIA 03/12 - TARDE -->
+    <section class="day-section">
+        <div class="day-header">
+            <h2>📅 03 de Dezembro (Quinta-feira)</h2>
+            <span class="badge">Período: Tarde</span>
+        </div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Horário</th>
+                    <th>Grupo</th>
+                    <th>Cenário Atribuído</th>
+                    <th>Integrantes</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="time-col">13:30 – 13:45</td>
+                    <td class="group-col">GRUPO 03</td>
+                    <td class="scenario-col">Cenário 8 — Controle de Produção</td>
+                    <td class="members-col">Keynan, Felipe, Dandara, Arthur</td>
+                </tr>
+                <tr>
+                    <td class="time-col">13:45 – 14:00</td>
+                    <td class="group-col">GRUPO 07</td>
+                    <td class="scenario-col">Cenário 9 — Assistência Técnica</td>
+                    <td class="members-col">Otavio, Luis Felipe, Stephany, Vinicius</td>
+                </tr>
+                <tr>
+                    <td class="time-col">14:00 – 14:15</td>
+                    <td class="group-col">GRUPO 06</td>
+                    <td class="scenario-col">Cenário 2 — Almoxarifado Industrial</td>
+                    <td class="members-col">Rebeca, Maria Eduarda, Samira, Vinicius</td>
+                </tr>
+                <tr>
+                    <td class="time-col">14:15 – 14:30</td>
+                    <td class="group-col">GRUPO 04</td>
+                    <td class="scenario-col">Cenário 10 — Centro de Treinamento</td>
+                    <td class="members-col">Lucas, Beatriz, Francisco, Isabella</td>
+                </tr>
+                <tr>
+                    <td class="time-col">14:30 – 14:45</td>
+                    <td class="group-col">GRUPO 01</td>
+                    <td class="scenario-col">Cenário 1 — Manutenção Industrial</td>
+                    <td class="members-col">Franz, Davi, Gabriel, Gabrielli</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- DIA 04/12 - MANHÃ -->
+    <section class="day-section">
+        <div class="day-header">
+            <h2>📅 04 de Dezembro (Sexta-feira)</h2>
+            <span class="badge">Período: Manhã</span>
+        </div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Horário</th>
+                    <th>Grupo</th>
+                    <th>Cenário Atribuído</th>
+                    <th>Integrantes</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="time-col">08:00 – 08:15</td>
+                    <td class="group-col">GRUPO 08</td>
+                    <td class="scenario-col">Cenário 7 — Restaurante Industrial</td>
+                    <td class="members-col">Matheus Oricolli, Nicolas, Vanessa, Rennan</td>
+                </tr>
+                <tr>
+                    <td class="time-col">08:15 – 08:30</td>
+                    <td class="group-col">GRUPO 02</td>
+                    <td class="scenario-col">Cenário 3 — Oficina Mecânica</td>
+                    <td class="members-col">Luana, Larissa, Leonardo, Livia</td>
+                </tr>
+                <tr>
+                    <td class="time-col">08:30 – 08:45</td>
+                    <td class="group-col">GRUPO 05</td>
+                    <td class="scenario-col">Cenário 5 — Clínica Ocupacional</td>
+                    <td class="members-col">Sophia, Matheus, Pedro, Rafael</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+</div>
+
+</body>
+</html>
