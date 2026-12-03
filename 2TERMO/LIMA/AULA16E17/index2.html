@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seleção de Perfil</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .form-container {
+      background: #ffffff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      width: 100%;
+      max-width: 400px;
+    }
+
+    h2 {
+      margin-top: 0;
+      font-size: 18px;
+      color: #333;
+      text-align: center;
+    }
+
+    .grupo-opcoes {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    
+    .grupo-opcoes input[type="radio"] {
+      display: none;
+    }
+
+    
+    .grupo-opcoes label {
+      flex: 1;
+      text-align: center;
+      padding: 12px 15px;
+      border: 2px solid #ccc;
+      border-radius: 8px;
+      background-color: #fff;
+      color: #555;
+      font-weight: bold;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    
+    .grupo-opcoes label:hover {
+      border-color: #888;
+    }
+
+    
+    .grupo-opcoes input[type="radio"]:checked + label {
+      background-color: #28a745; 
+      border-color: #28a745;    
+      color: #ffffff;          
+    }
+
+    button[type="submit"] {
+      width: 100%;
+      padding: 12px;
+      background-color: #28a745;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button[type="submit"]:hover {
+      background-color: #218838;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="form-container">
+    <h2>Selecione seu perfil</h2>
+    
+    <form action="#" method="POST">
+      <div class="grupo-opcoes">
+        
+        <input type="radio" id="aluno" name="perfil" value="aluno" required>
+        <label for="aluno">Aluno</label>
+
+        <input type="radio" id="professor" name="perfil" value="professor">
+        <label for="professor">Professor</label>
+
+        <input type="radio" id="outros" name="perfil" value="outros">
+        <label for="outros">Outros</label>
+
+      </div>
+
+      <button type="submit">Continuar</button>
+    </form>
+  </div>
+
+</body>
+</html>
